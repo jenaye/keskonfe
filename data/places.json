@@ -1,0 +1,484 @@
+{
+  "$schema": "./schema.json",
+  "places": [
+    {
+      "id": "stimuli-et-compagnie",
+      "name": "Stimuli & Compagnie",
+      "description": "Parc sensoriel adapté aux tout-petits : lumières, textures, sons.",
+      "address": "53 Avenue de l'Europe, 59223 Roncq",
+      "lat": 50.7566,
+      "lng": 3.1293,
+      "website": "https://www.stimulietcompagnie.com/",
+      "phone": "+33320485959",
+      "social": {
+        "instagram": "https://www.instagram.com/stimulietcompagnie/",
+        "facebook": "https://www.facebook.com/stimulietcompagnie/"
+      },
+      "reservation": false,
+      "reservationDays": ["tue", "thu", "fri"],
+      "hoursNote": "Mardi, jeudi et vendredi : sur réservation. Mercredi et samedi : 09:15–18:15.",
+      "temporary": false,
+      "photos": [
+        "https://static.wixstatic.com/media/c94c8f_54bc07c942584a258b1c28d056d2de54~mv2.jpg/v1/fill/w_1920,h_800,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c94c8f_54bc07c942584a258b1c28d056d2de54~mv2.jpg"
+      ],
+      "activities": [
+        {
+          "category": "sensoriel",
+          "ageMin": 0,
+          "ageMax": 6,
+          "price": 12,
+          "priceNote": "+2€ par adulte"
+        }
+      ],
+      "hours": {
+        "mon": [],
+        "tue": [],
+        "wed": [
+          "09:15-18:15"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "09:15-18:15"
+        ],
+        "sun": []
+      }
+    },
+    {
+      "id": "parc-glycines",
+      "name": "Parc des glycines",
+      "description": "Parc sensoriel adapté aux tout-petits : lumières, textures, sons.",
+      "address": "8 Rue Raoul Follereau, 59126 Linselles",
+      "lat": 50.737,
+      "lng": 3.077,
+      "website": "https://www.linselles.fr/parcs-aires-de-jeux-et-de-pique-nique/",
+      "phone": "+33320485959",
+      "social": {
+        "instagram": "https://www.instagram.com/stimulietcompagnie/",
+        "facebook": "https://www.facebook.com/stimulietcompagnie/"
+      },
+      "reservation": false,
+      "temporary": false,
+      "photos": [
+        "https://www.linselles.fr/wp-content/uploads/2024/11/IMG_1390-scaled.jpg"
+      ],
+      "activities": [
+        {
+          "category": "nature",
+          "ageMin": 0,
+          "ageMax": 6,
+          "price": 12,
+          "priceNote": "Entrée gratuite"
+        }
+      ],
+      "hours": {
+        "mon": [
+          "09:00-19:00"
+        ],
+        "tue": [
+          "09:00-19:00"
+        ],
+        "wed": [
+          "09:00-19:00"
+        ],
+        "thu": [
+          "09:00-19:00"
+        ],
+        "fri": [
+          "09:00-19:00"
+        ],
+        "sat": [
+          "09:00-19:00"
+        ],
+        "sun": [
+          "09:00-19:00"
+        ]
+      }
+    },
+    {
+      "id": "jardinchlorophylle",
+      "name": "Le Jardin de Chlorophylle",
+      "description": "Parc sensoriel adapté aux tout-petits : lumières, textures, sons.",
+      "address": "315 Grande Rue, 59100 Roubaix",
+      "lat": 50.6954906,
+      "lng": 3.1929657,
+      "website": "https://www.jardindechlorophylle.com/",
+      "phone": "+33767282130",
+      "social": {
+        "instagram": "https://www.instagram.com/jardinchlorophylle/",
+        "facebook": "https://www.facebook.com/JardinChlorophylle/"
+      },
+      "reservation": false,
+      "temporary": false,
+      "photos": [
+        "https://www.jardindechlorophylle.com/wp-content/uploads/2025/10/familles-1024x686.webp"
+      ],
+      "activities": [
+        {
+          "category": "nature",
+          "ageMin": 0,
+          "ageMax": 6,
+          "price": 12,
+          "priceNote": "+2€ par adulte"
+        }
+      ],
+      "hours": {
+        "mon": [],
+        "tue": [
+          "10:00-18:00"
+        ],
+        "wed": [
+          "10:00-18:00"
+        ],
+        "thu": [
+          "10:00-18:00"
+        ],
+        "fri": [
+          "10:00-18:00"
+        ],
+        "sat": [
+          "10:00-18:00"
+        ],
+        "sun": [
+          "10:00-18:00"
+        ]
+      }
+    },
+    {
+      "id": "battleKart-mouscron",
+      "name": "BattleKart Mouscron",
+      "description": "Mario Kart en vrai !",
+      "address": "Rue du Valemprez 20A, 7711 Mouscron, Belgique",
+      "lat": 50.72102,
+      "lng": 3.30245,
+      "website": "https://www.battlekart.com/fr/mouscron",
+      "phone": "-",
+      "social": {
+        "instagram": "https://www.instagram.com/battlekart_mouscron/"
+      },
+      "reservation": true,
+      "temporary": false,
+      "photos": [
+        "https://storage.battlekart.com/cloud/80039a6be0e2f3c9912bcde7ac4f463e"
+      ],
+      "activities": [
+        {
+          "category": "voitures",
+          "ageMin": 0,
+          "ageMax": 99,
+          "price": 9,
+          "priceNote": "pour 10m"
+        }
+      ],
+      "hours": {
+        "mon": [],
+        "tue": [
+          "16:00-21:00"
+        ],
+        "wed": [
+          "14:00-21:00"
+        ],
+        "thu": [
+          "16:00-21:00"
+        ],
+        "fri": [
+          "16:00-23:59"
+        ],
+        "sat": [
+          "10:00-23:59"
+        ],
+        "sun": [
+          "10:00-20:00"
+        ]
+      }
+    },
+    {
+      "id": "littlecabana",
+      "name": "Little Cabana",
+      "description": "Little Cabana & Little Play Studio Croix",
+      "address": "2, Rue Jean Monnet, 59170 CROIX",
+      "lat": 50.6766,
+      "lng": 3.1362,
+      "website": "https://littlecabana.fr/",
+      "phone": "-",
+      "social": {
+        "instagram": "https://www.instagram.com/little.cabana/?hl=fr"
+      },
+      "reservation": true,
+      "temporary": false,
+      "photos": [
+        "https://static.actu.fr/uploads/2024/07/e5579c802a966f9579c802a96cd579v.jpg"
+      ],
+      "activities": [
+        {
+          "category": "sensoriel",
+          "ageMin": 0,
+          "ageMax": 99,
+          "price": 12,
+          "priceNote": "gratuit pour les - de 1ans (billet adulte obligatoire donc + "
+        }
+      ],
+      "hours": {
+        "mon": [],
+        "tue": [],
+        "wed": [],
+        "thu": [],
+        "fri": [],
+        "sat": [],
+        "sun": []
+      },
+      "bookingSlots": {
+        "mon": [],
+        "tue": ["10:00"],
+        "wed": ["10:00", "13:45", "16:15"],
+        "thu": [],
+        "fri": ["10:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00"],
+        "sat": ["09:15", "11:45", "14:15", "16:45"],
+        "sun": ["09:15", "11:45", "14:15", "16:45"]
+      },
+      "hoursNote": "Ouverture par créneaux de réservation. Chaque créneau correspond au début d'une session de 2 heures."
+    },
+    {
+      "id": "zoo-de-lille",
+      "name": "Zoo de Lille",
+      "description": "Zoo municipal gratuit au cœur du parc de la Citadelle.",
+      "address": "Avenue Mathias Delobel, 59000 Lille",
+      "lat": 50.6394,
+      "lng": 3.0439,
+      "website": "https://zoo.lille.fr/",
+      "phone": "+33328520700",
+      "social": {
+        "facebook": "https://www.facebook.com/ZoodeLille/"
+      },
+      "reservation": false,
+      "temporary": false,
+      "photos": [
+        "https://www.lille.fr/var/www/storage/images/mediatheque/mairie-de-lille/n1/que-faire-a-lille/envie-de-nature/parcs-jardins-et-zoo/zoo-de-lille/95280-1-fre-FR/zoo-de-lille.jpg"
+      ],
+      "activities": [
+        {
+          "category": "animaux",
+          "ageMin": 0,
+          "ageMax": 99,
+          "price": 0,
+          "priceNote": "Entrée gratuite pour - de 5ans (6e adulte, 3e enfant)"
+        }
+      ],
+      "hours": {
+        "mon": [
+          "10:00-18:00"
+        ],
+        "tue": [
+          "10:00-18:00"
+        ],
+        "wed": [
+          "10:00-18:00"
+        ],
+        "thu": [
+          "10:00-18:00"
+        ],
+        "fri": [
+          "10:00-18:00"
+        ],
+        "sat": [
+          "10:00-18:00"
+        ],
+        "sun": [
+          "10:00-18:00"
+        ]
+      }
+    },
+    {
+      "id": "la-ferme-dehaudt",
+      "name": "La ferme Dehaudt à Wasquehal",
+      "description": "Ferme pédagogique",
+      "address": "Imp. du Triest, 59290 Wasquehal",
+      "lat": 50.67419,
+      "lng": 3.12004,
+      "website": "https://www.ville-wasquehal.fr/temps-libre/ferme-dehaudt/",
+      "phone": "+33320657244",
+      "social": {},
+      "reservation": false,
+      "temporary": false,
+      "photos": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiKlIWQVq1BshivDziEGTVZxJZHe-sIJcD82oq0TxyvkYXhkdKARQGEh0&s=10"
+      ],
+      "activities": [
+        {
+          "category": "animaux",
+          "ageMin": 2,
+          "ageMax": 99,
+          "price": 6,
+          "priceNote": "Entrée gratuite"
+        }
+      ],
+      "hours": {
+        "mon": [],
+        "tue": [
+          "10:00-18:00"
+        ],
+        "wed": [
+          "10:00-18:00"
+        ],
+        "thu": [
+          "10:00-18:00"
+        ],
+        "fri": [
+          "10:00-18:00"
+        ],
+        "sat": [
+          "10:00-18:00"
+        ],
+        "sun": [
+          "10:00-18:00"
+        ]
+      }
+    },
+    {
+      "id": "parc-mosaic",
+      "name": "Parc Mosaïc",
+      "description": "Jardin des cultures avec aires de jeux, animaux de la ferme et labyrinthes.",
+      "address": "Rue Guy Mocquet, 59830 Houplin-Ancoisne",
+      "lat": 50.5744,
+      "lng": 2.9897,
+      "website": "https://enm.lillemetropole.fr/3113/parc-mosaic.htm",
+      "phone": "+33320634111",
+      "social": {},
+      "reservation": false,
+      "temporary": false,
+      "photos": [],
+      "activities": [
+        {
+          "category": "nature",
+          "ageMin": 0,
+          "ageMax": 99,
+          "price": 28,
+          "priceNote": "PASS SOLO ENM donne acces à : MOSAIC, Musée de plein air, aux Près du Hem"
+        },
+        {
+          "category": "animaux",
+          "ageMin": 2,
+          "ageMax": 99,
+          "price": 4,
+          "priceNote": "Ferme pédagogique incluse"
+        },
+        {
+          "category": "jeux",
+          "ageMin": 2,
+          "ageMax": 12,
+          "price": 0,
+          "priceNote": "Aires de jeux libres"
+        }
+      ],
+      "hours": {
+        "mon": [],
+        "tue": [
+          "10:00-18:00"
+        ],
+        "wed": [
+          "10:00-18:00"
+        ],
+        "thu": [
+          "10:00-18:00"
+        ],
+        "fri": [
+          "10:00-18:00"
+        ],
+        "sat": [
+          "10:00-19:00"
+        ],
+        "sun": [
+          "10:00-19:00"
+        ]
+      }
+    },
+    {
+      "id": "marche-noel-lille-2025",
+      "name": "Marché de Noël de Lille (exemple tmp)",
+      "description": "Grande roue, chalets, vin chaud et manèges place Rihour.",
+      "address": "Place Rihour, 59000 Lille",
+      "lat": 50.6358,
+      "lng": 3.0617,
+      "website": "https://www.lilletourism.com/marche-de-noel.html",
+      "phone": "",
+      "social": {},
+      "reservation": false,
+      "temporary": true,
+      "dateStart": "2025-11-21",
+      "dateEnd": "2025-12-30",
+      "photos": [],
+      "activities": [
+        {
+          "category": "evenement",
+          "ageMin": 0,
+          "ageMax": 99,
+          "price": 0,
+          "priceNote": "Entrée libre, manèges payants"
+        }
+      ],
+      "hours": {
+        "mon": [
+          "11:00-21:00"
+        ],
+        "tue": [
+          "11:00-21:00"
+        ],
+        "wed": [
+          "11:00-21:00"
+        ],
+        "thu": [
+          "11:00-21:00"
+        ],
+        "fri": [
+          "11:00-22:00"
+        ],
+        "sat": [
+          "10:00-22:00"
+        ],
+        "sun": [
+          "10:00-21:00"
+        ]
+      }
+    },
+    {
+      "id": "lemondedenoe",
+      "name": "Le Monde de noé",
+      "description": "Parc de jeux indoor avec structures géantes et espace bébé séparé.",
+      "address": "76 Rue de la Gare, 59170 Croix",
+      "lat": 50.6778,
+      "lng": 3.1415,
+      "website": "https://www.lemondedenoe.fr/reservation",
+      "phone": "+33975610823",
+      "social": {
+        "instagram": "https://www.instagram.com/le_mondedenoe/"
+      },
+      "reservation": false,
+      "temporary": false,
+      "photos": [],
+      "activities": [
+        {
+          "category": "animaux",
+          "ageMin": 4,
+          "ageMax": 99,
+          "price": 25,
+          "priceNote": "Tarif plein journée"
+        }
+      ],
+      "hours": {
+        "mon": [],
+        "tue": [],
+        "wed": [
+          "10:00-18:00"
+        ],
+        "thu": [],
+        "fri": [],
+        "sat": [
+          "10:00-18:00"
+        ],
+        "sun": [
+          "10:00-18:00"
+        ]
+      }
+    }
+  ]
+}

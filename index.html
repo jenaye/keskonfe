@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="keskonfé – la carte des activités pour enfants dans les Hauts-de-France et au-delà." />
+  <meta name="referrer" content="no-referrer-when-downgrade" />
+  <!--
+    CSP: scripts/styles only from this origin + the CDNs we pin with SRI.
+    Images are user-contributed via JSON (any https host). Tiles come from OSM.
+  -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' https://cdn.jsdelivr.net https://unpkg.com;
+    style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com;
+    img-src 'self' data: https: https://*.tile.openstreetmap.org;
+    connect-src 'self';
+    font-src 'self' https://cdn.jsdelivr.net;
+    base-uri 'self';
+    form-action 'self';
+    frame-ancestors 'none';
+    object-src 'none';
+  " />
+  <title>keskonfé – Activités enfants Hauts-de-France</title>
+
+  <!-- Bulma CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css"
+    integrity="sha256-jvKeCDMTjbRJVgsP4pWGqg6cOZgNzwWdPnTz0APrHyI="
+    crossorigin="anonymous"
+  />
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin="anonymous"
+  />
+
+  <!-- Leaflet MarkerCluster -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+    integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc="
+    crossorigin="anonymous"
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+    integrity="sha256-YSWCMtmNZNwqex4CEw1nQhvFub2lmU7vcCKP+XVwwXA="
+    crossorigin="anonymous"
+  />
+
+  <link rel="stylesheet" href="./css/app.css" />
+  <!-- Applique le thème avant le render pour éviter le flash. Même-origine, OK CSP. -->
+  <script src="./js/theme-init.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div class="layout">
+      <!-- Sidebar filtres -->
+      <aside class="sidebar" id="sidebar">
+        <header class="sidebar-header">
+          <div class="is-flex is-justify-content-space-between is-align-items-center">
+            <div>
+              <h1 class="title is-4 mb-1">🗺️ keskonfé</h1>
+              <p class="subtitle is-7 has-text-grey mb-0">Activités enfants – Hauts-de-France</p>
+            </div>
+            <button
+              id="theme-toggle"
+              class="theme-toggle"
+              type="button"
+              aria-label="Basculer le thème clair/sombre"
+              title="Basculer le thème"
+            >
+              <span class="theme-icon" aria-hidden="true">🌙</span>
+            </button>
+          </div>
+        </header>
+
+        <div class="field">
+          <div class="control has-icons-left">
+            <input
+              class="input"
+              type="search"
+              id="search"
+              placeholder="Rechercher un lieu…"
+              autocomplete="off"
+              maxlength="100"
+            />
+            <span class="icon is-left">🔍</span>
+          </div>
+        </div>
+
+        <details class="filter-group" open>
+          <summary>Âge de l'enfant</summary>
+          <div id="filter-ages" class="filter-chips"></div>
+        </details>
+
+        <details class="filter-group" open>
+          <summary>Type d'activité</summary>
+          <div id="filter-categories" class="filter-chips"></div>
+        </details>
+
+        <details class="filter-group">
+          <summary>Prix</summary>
+          <div id="filter-prices" class="filter-chips"></div>
+        </details>
+
+        <details class="filter-group">
+          <summary>Jours d'ouverture</summary>
+          <div id="filter-days" class="filter-chips"></div>
+        </details>
+
+        <details class="filter-group">
+          <summary>Options</summary>
+          <label class="checkbox is-block mt-2">
+            <input type="checkbox" id="filter-open-now" />
+            Ouvert maintenant
+          </label>
+          <label class="checkbox is-block mt-2">
+            <input type="checkbox" id="filter-temporary" />
+            Événements temporaires uniquement
+          </label>
+          <label class="checkbox is-block mt-2">
+            <input type="checkbox" id="filter-no-reservation" />
+            Sans réservation
+          </label>
+        </details>
+
+        <div class="places-list-wrapper">
+          <div class="places-list-header">
+            <span>Lieux</span>
+            <span class="places-list-count"><span id="results-count">0</span></span>
+          </div>
+          <div id="places-list" class="places-list" role="list"></div>
+        </div>
+
+        <div class="sidebar-footer">
+          <button class="button is-small is-light is-fullwidth" id="reset-filters">
+            Réinitialiser les filtres
+          </button>
+          <p class="help has-text-centered mt-3">
+            <a href="https://github.com/YOUR-USERNAME/keskonfe" target="_blank" rel="noopener noreferrer">
+              Contribuer sur GitHub
+            </a>
+          </p>
+        </div>
+      </aside>
+
+      <!-- Carte -->
+      <main class="map-wrapper">
+        <!-- Bouton burger flottant visible uniquement sur mobile -->
+        <button
+          id="burger"
+          class="burger-floating"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+        <div id="map" role="application" aria-label="Carte des activités"></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin="anonymous"
+  ></script>
+  <script
+    src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+    integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg="
+    crossorigin="anonymous"
+  ></script>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

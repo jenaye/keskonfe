@@ -1,0 +1,24 @@
+{
+  "categories": [
+    { "id": "sensoriel", "label": "Sensoriel", "color": "#9b5de5", "icon": "✨" },
+    { "id": "animaux", "label": "Animaux", "color": "#f15bb5", "icon": "🐾" },
+    { "id": "voitures", "label": "Voitures / Transports", "color": "#00bbf9", "icon": "🚗" },
+    { "id": "nature", "label": "Nature / Parcs", "color": "#06d6a0", "icon": "🌳" },
+    { "id": "culture", "label": "Culture / Musée", "color": "#ffd166", "icon": "🏛️" },
+    { "id": "jeux", "label": "Jeux / Loisirs", "color": "#ef476f", "icon": "🎠" },
+    { "id": "sport", "label": "Sport", "color": "#118ab2", "icon": "⚽" },
+    { "id": "evenement", "label": "Événement temporaire", "color": "#f77f00", "icon": "🎄" }
+  ],
+  "ageRanges": [
+    { "id": "0-2", "label": "0-2 ans", "min": 0, "max": 2 },
+    { "id": "2-5", "label": "2-5 ans", "min": 2, "max": 5 },
+    { "id": "5-10", "label": "5-10 ans", "min": 5, "max": 10 },
+    { "id": "10+", "label": "10 ans et +", "min": 10, "max": 99 }
+  ],
+  "priceRanges": [
+    { "id": "free", "label": "Gratuit", "min": 0, "max": 0 },
+    { "id": "cheap", "label": "< 10€", "min": 0.01, "max": 10 },
+    { "id": "mid", "label": "10€ - 20€", "min": 10, "max": 20 },
+    { "id": "expensive", "label": "> 20€", "min": 20, "max": 9999 }
+  ]
+}
