@@ -69,6 +69,7 @@ function cacheDom() {
   DOM.reset = document.getElementById('reset-filters');
   DOM.count = document.getElementById('results-count');
   DOM.burger = document.getElementById('burger');
+  DOM.sidebarClose = document.getElementById('sidebar-close');
   DOM.sidebar = document.getElementById('sidebar');
   DOM.themeToggle = document.getElementById('theme-toggle');
   DOM.themeIcon = DOM.themeToggle?.querySelector('.theme-icon') ?? null;
@@ -243,6 +244,12 @@ function bindEvents() {
       DOM.sidebar.classList.toggle('is-open');
       const open = DOM.sidebar.classList.contains('is-open');
       DOM.burger.setAttribute('aria-expanded', String(open));
+    });
+  }
+  if (DOM.sidebarClose) {
+    DOM.sidebarClose.addEventListener('click', () => {
+      DOM.sidebar.classList.remove('is-open');
+      DOM.burger?.setAttribute('aria-expanded', 'false');
     });
   }
   if (DOM.themeToggle) {

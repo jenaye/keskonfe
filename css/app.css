@@ -151,6 +151,29 @@ body {
 }
 .theme-toggle:hover { background: var(--bg-elev-2); }
 
+/* ===== Sidebar close (mobile only) ===== */
+.sidebar-header-actions {
+  gap: 0.4rem;
+  align-items: center;
+}
+.sidebar-close {
+  display: none; /* shown only on mobile */
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: var(--text);
+  flex-shrink: 0;
+  transition: background 0.15s ease;
+}
+.sidebar-close:hover { background: var(--bg-elev-2); }
+.sidebar-close:active { transform: scale(0.95); }
+
 /* ===== Burger (mobile only) ===== */
 .burger-floating {
   display: none;
@@ -606,6 +629,7 @@ body {
 /* ===== Mobile ===== */
 @media (max-width: 1023px) {
   .burger-floating { display: flex; }
+  .sidebar-close { display: inline-flex; }
 
   .sidebar {
     position: absolute;
